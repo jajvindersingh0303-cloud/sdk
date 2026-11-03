@@ -21,6 +21,8 @@ import Animated, {
   withTiming,
 } from 'react-native-reanimated'
 import { SizableText, View, YStack, useTheme } from 'tamagui'
+import { frameFocus } from './frameFocus'
+import { FocusRing } from './FocusRing'
 
 export type FloatingLabelInputProps = Omit<TextInputProps, 'placeholder'> & {
   /** Label that floats up when focused or filled. */
@@ -109,6 +111,8 @@ export function FloatingLabelInput({
     onChangeText?.(t)
   }, [onChangeText])
 
+  const frame = frameFocus(!!error, focused, { rest: '$color5', focus: '$color8' }, Platform.OS === 'web')
+
   return (
     <YStack gap="$1.5">
       <View
@@ -116,12 +120,14 @@ export function FloatingLabelInput({
         height={56}
         borderWidth={1}
         borderRadius="$4"
-        borderColor={error ? '$red9' : (focused ? '$color8' : '$color5')}
+        borderColor={frame.borderColor}
+        {...frame.ring}
         backgroundColor="$color1"
         paddingHorizontal="$3"
         justifyContent="flex-end"
         paddingBottom={8}
       >
+        {frame.overlay && <FocusRing radius={10} /> /* the frame is $4 = 9px, plus 1 */}
         <Animated.View
           pointerEvents="none"
           style={[
