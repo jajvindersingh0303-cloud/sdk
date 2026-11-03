@@ -61,7 +61,7 @@ export function PasswordInput({ value = '', onChangeText, placeholder = 'Passwor
           <SizableText size="$1" color={strength.color}>{strength.label}</SizableText>
         </YStack>
       )}
-      {error && <SizableText size="$2" color="$red9">{error}</SizableText>}
+      {error && <SizableText size="$2" color="$red11">{error}</SizableText>}
     </YStack>
   )
 }
