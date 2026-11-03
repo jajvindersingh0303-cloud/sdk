@@ -1,6 +1,9 @@
 import { useState, useCallback } from 'react'
+import { Platform } from 'react-native'
 import { Input, SizableText, XStack, YStack } from 'tamagui'
 import { Eye, EyeOff } from '@tamagui/lucide-icons'
+import { frameFocus } from './frameFocus'
+import { FocusRing } from './FocusRing'
 
 export type PasswordInputProps = {
   value?: string
@@ -25,14 +28,17 @@ export function PasswordInput({ value = '', onChangeText, placeholder = 'Passwor
   const [focused, setFocused] = useState(false)
   const toggle = useCallback(() => setVisible(v => !v), [])
   const strength = getStrength(value)
+  const frame = frameFocus(!!error, focused, { rest: '$color6', focus: '$color9' }, Platform.OS === 'web')
 
   return (
     <YStack gap="$1.5">
       {label && <SizableText size="$3" color="$color11" fontWeight="500">{label}</SizableText>}
       <XStack
-        borderWidth={1} borderColor={error ? '$red9' : focused ? '$color9' : '$color6'} borderRadius="$3"
+        borderWidth={1} borderColor={frame.borderColor} borderRadius="$3"
+        {...frame.ring}
         backgroundColor="$color2" alignItems="center" paddingRight="$2"
       >
+        {frame.overlay && <FocusRing radius={8} /> /* the frame is $3 = 7px, plus 1 */}
         <Input
           flex={1} size={size} value={value} onChangeText={onChangeText}
           placeholder={placeholder} placeholderTextColor="$color8"
