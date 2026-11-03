@@ -111,7 +111,7 @@ export function FloatingLabelInput({
     onChangeText?.(t)
   }, [onChangeText])
 
-  const frame = frameFocus(!!error, focused, { rest: '$color5', focus: '$color8' }, Platform.OS === 'web')
+  const frame = frameFocus(!!error, focused, { rest: '$color5', focus: '$color9' }, Platform.OS === 'web')
 
   return (
     <YStack gap="$1.5">
@@ -137,7 +137,7 @@ export function FloatingLabelInput({
         >
           <SizableText
             size="$3"
-            color={error ? '$red10' : '$color11'}
+            color={error ? '$red11' : '$color11'}
             textTransform={(focused || filled) ? 'uppercase' : undefined}
             letterSpacing={(focused || filled) ? 1 : 0}
             fontWeight={(focused || filled) ? '600' : '400'}
@@ -170,7 +170,7 @@ export function FloatingLabelInput({
       </View>
 
       {error ? (
-        <SizableText size="$2" color="$red10">{error}</SizableText>
+        <SizableText size="$2" color="$red11">{error}</SizableText>
       ) : hint ? (
         <SizableText size="$2" color="$color11">{hint}</SizableText>
       ) : null}

@@ -61,7 +61,7 @@ describe('frameFocus', () => {
       expect(src).toContain('borderWidth={1}')
     }
     const ring = readFileSync(new URL('../src/patterns/FocusRing.tsx', import.meta.url), 'utf8')
-    expect(ring).toMatch(/pointerEvents="none" position="absolute" top=\{-2\} left=\{-2\} right=\{-2\} bottom=\{-2\}/)
+    expect(ring).toMatch(/pointerEvents="none" accessible=\{false\} importantForAccessibility="no" position="absolute" top=\{-2\} left=\{-2\} right=\{-2\} bottom=\{-2\}/)
     expect(ring).toContain('borderColor="$red10"')
     expect(readFileSync(new URL('../src/patterns/PasswordInput.tsx', import.meta.url), 'utf8')).toContain('<FocusRing radius={8} />')
     expect(readFileSync(new URL('../src/patterns/FloatingLabelInput.tsx', import.meta.url), 'utf8')).toContain('<FocusRing radius={10} />')
