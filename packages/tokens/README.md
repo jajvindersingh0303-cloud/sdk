@@ -151,6 +151,15 @@ On native, `<OTFProvider defaultTheme="dark">` picks light or dark; to theme nat
 - [`@otfdashkit/ui-native`](https://www.npmjs.com/package/@otfdashkit/ui-native) — native counterpart, same token language
 - [`@otfdashkit/eslint-plugin-otf-design`](https://www.npmjs.com/package/@otfdashkit/eslint-plugin-otf-design) — lint rule that rejects hex literals and default Tailwind palette classes
 
+## Need a whole app, not just tokens?
+
+This package is free and MIT. When you want a complete, working app that already uses it, pick the kit that matches what you are building:
+
+- Web: [SaaS Dashboard Kit](https://otf-kit.dev/templates/saas-dashboard), or [Atlas, the AI Agent SaaS Kit](https://otf-kit.dev/templates/ai-saas-kit).
+- Mobile (Expo): [Fitness](https://otf-kit.dev/templates/fitness-kit), [Arcade](https://otf-kit.dev/templates/arcade-kit), [Booking](https://otf-kit.dev/templates/booking-kit) or [Marketplace](https://otf-kit.dev/templates/marketplace-kit).
+
+Compare every kit: [otf-kit.dev/templates](https://otf-kit.dev/templates).
+
 ## Community
 
 **[discord.gg/gpXyu7SqNZ](https://discord.gg/gpXyu7SqNZ)** — questions, bugs, feature requests.
