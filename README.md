@@ -165,7 +165,7 @@ Every screen below is a live demo you can click through. They are the six [OTF k
   </tr>
 </table>
 
-<sub>The first two and the blocks are web. Fitness, Arcade and Booking are Expo apps for iOS, Android and the web from one codebase; so is the <a href="https://marketplace-app.otf-kit.dev">Marketplace</a> kit.</sub>
+<sub>The first two and the blocks are web. Fitness, Arcade and Booking are Expo apps for iOS, Android and the web from one codebase; so is the <a href="https://otf-kit.dev/templates/marketplace-kit">Marketplace kit</a> (<a href="https://marketplace-app.otf-kit.dev">live demo</a>).</sub>
 
 ## Packages
 

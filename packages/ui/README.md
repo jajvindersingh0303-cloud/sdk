@@ -127,6 +127,15 @@ Pair with [`@otfdashkit/eslint-plugin-otf-design`](https://www.npmjs.com/package
 - [`@otfdashkit/tokens`](https://www.npmjs.com/package/@otfdashkit/tokens) — design tokens (CSS vars + Tamagui config)
 - [`@otfdashkit/cli`](https://www.npmjs.com/package/@otfdashkit/cli) — heavy-peer component installer (Skia, Reanimated, MMKV)
 
+## Need a whole app, not just components?
+
+This package is free and MIT. When you want a complete, working app built on it, the paid web kits ship the full source:
+
+- [SaaS Dashboard Kit](https://otf-kit.dev/templates/saas-dashboard): a web SaaS app (live demo at [saas.otf-kit.dev](https://saas.otf-kit.dev/)).
+- [Atlas, the AI Agent SaaS Kit](https://otf-kit.dev/templates/ai-saas-kit): a web app with agents, skills, team rooms, tasks and a Stripe-billed credits ledger.
+
+Compare every kit, web and mobile: [otf-kit.dev/templates](https://otf-kit.dev/templates).
+
 ## Community
 
 Questions, bugs, feature requests: **[discord.gg/gpXyu7SqNZ](https://discord.gg/gpXyu7SqNZ)**.
