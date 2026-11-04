@@ -155,8 +155,8 @@ On native, `<OTFProvider defaultTheme="dark">` picks light or dark; to theme nat
 
 This package is free and MIT. When you want a complete, working app that already uses it, pick the kit that matches what you are building:
 
-- Web: [SaaS Dashboard Kit](https://otf-kit.dev/templates/saas-dashboard), or [Atlas, the AI Agent SaaS Kit](https://otf-kit.dev/templates/ai-saas-kit).
-- Mobile (Expo): [Fitness](https://otf-kit.dev/templates/fitness-kit), [Arcade](https://otf-kit.dev/templates/arcade-kit), [Booking](https://otf-kit.dev/templates/booking-kit) or [Marketplace](https://otf-kit.dev/templates/marketplace-kit).
+- Web: [SaaS Dashboard Kit](https://otf-kit.dev/templates/saas-dashboard?utm_source=owned&utm_medium=referral&utm_campaign=sdk-to-kit&utm_content=readme-tokens), or [Atlas, the AI Agent SaaS Kit](https://otf-kit.dev/templates/ai-saas-kit?utm_source=owned&utm_medium=referral&utm_campaign=sdk-to-kit&utm_content=readme-tokens).
+- Mobile (Expo): [Fitness](https://otf-kit.dev/templates/fitness-kit?utm_source=owned&utm_medium=referral&utm_campaign=sdk-to-kit&utm_content=readme-tokens), [Arcade](https://otf-kit.dev/templates/arcade-kit?utm_source=owned&utm_medium=referral&utm_campaign=sdk-to-kit&utm_content=readme-tokens), [Booking](https://otf-kit.dev/templates/booking-kit?utm_source=owned&utm_medium=referral&utm_campaign=sdk-to-kit&utm_content=readme-tokens) or [Marketplace](https://otf-kit.dev/templates/marketplace-kit?utm_source=owned&utm_medium=referral&utm_campaign=sdk-to-kit&utm_content=readme-tokens).
 
 Compare every kit: [otf-kit.dev/templates](https://otf-kit.dev/templates).
 
