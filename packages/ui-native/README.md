@@ -127,10 +127,10 @@ npx @otfdashkit/cli add shockwave
 
 This package is free and MIT. When you want a complete, working Expo app built on it, the paid mobile kits ship the full source:
 
-- [Fitness Kit](https://otf-kit.dev/templates/fitness-kit): Expo SDK 58 + Better Auth (live demo at [fitness-preview.otf-kit.dev](https://fitness-preview.otf-kit.dev/)).
-- [Arcade Kit](https://otf-kit.dev/templates/arcade-kit): Expo SDK 58, a games store.
-- [Booking Kit](https://otf-kit.dev/templates/booking-kit): Expo + Supabase Auth.
-- [Marketplace Kit](https://otf-kit.dev/templates/marketplace-kit): Expo SDK 58 + Better Auth.
+- [Fitness Kit](https://otf-kit.dev/templates/fitness-kit?utm_source=owned&utm_medium=referral&utm_campaign=sdk-to-kit&utm_content=readme-ui-native): Expo SDK 58 + Better Auth (live demo at [fitness-preview.otf-kit.dev](https://fitness-preview.otf-kit.dev/)).
+- [Arcade Kit](https://otf-kit.dev/templates/arcade-kit?utm_source=owned&utm_medium=referral&utm_campaign=sdk-to-kit&utm_content=readme-ui-native): Expo SDK 58, a games store.
+- [Booking Kit](https://otf-kit.dev/templates/booking-kit?utm_source=owned&utm_medium=referral&utm_campaign=sdk-to-kit&utm_content=readme-ui-native): Expo + Supabase Auth.
+- [Marketplace Kit](https://otf-kit.dev/templates/marketplace-kit?utm_source=owned&utm_medium=referral&utm_campaign=sdk-to-kit&utm_content=readme-ui-native): Expo SDK 58 + Better Auth.
 
 Compare every kit, mobile and web: [otf-kit.dev/templates](https://otf-kit.dev/templates).
 

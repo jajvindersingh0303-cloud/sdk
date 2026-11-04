@@ -131,8 +131,8 @@ Pair with [`@otfdashkit/eslint-plugin-otf-design`](https://www.npmjs.com/package
 
 This package is free and MIT. When you want a complete, working app built on it, the paid web kits ship the full source:
 
-- [SaaS Dashboard Kit](https://otf-kit.dev/templates/saas-dashboard): a web SaaS app (live demo at [saas.otf-kit.dev](https://saas.otf-kit.dev/)).
-- [Atlas, the AI Agent SaaS Kit](https://otf-kit.dev/templates/ai-saas-kit): a web app with agents, skills, team rooms, tasks and a Stripe-billed credits ledger.
+- [SaaS Dashboard Kit](https://otf-kit.dev/templates/saas-dashboard?utm_source=owned&utm_medium=referral&utm_campaign=sdk-to-kit&utm_content=readme-ui): a web SaaS app (live demo at [saas.otf-kit.dev](https://saas.otf-kit.dev/)).
+- [Atlas, the AI Agent SaaS Kit](https://otf-kit.dev/templates/ai-saas-kit?utm_source=owned&utm_medium=referral&utm_campaign=sdk-to-kit&utm_content=readme-ui): a web app with agents, skills, team rooms, tasks and a Stripe-billed credits ledger.
 
 Compare every kit, web and mobile: [otf-kit.dev/templates](https://otf-kit.dev/templates).
 
