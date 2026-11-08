@@ -43,6 +43,21 @@ pnpm add @otfdashkit/ui @otfdashkit/tokens
 # or:  bun add @otfdashkit/ui @otfdashkit/tokens
 ```
 
+## For agents
+
+Install OTF's free agent skills (MIT, [github.com/otf-kit/skills](https://github.com/otf-kit/skills)) in one line:
+
+```bash
+npx skills add otf-kit/skills
+```
+
+Example prompt for your coding agent:
+
+> Use @otfdashkit/ui to build a settings page with a profile form.
+
+- [llms.txt](https://otf-kit.dev/llms.txt): an index of every page on otf-kit.dev.
+- [/md mirror](https://otf-kit.dev/md/index.md): clean markdown for most pages at `/md/<page-path>.md`, for example [/md/docs/getting-started.md](https://otf-kit.dev/md/docs/getting-started.md).
+
 ## Tailwind setup
 
 Tailwind needs two things: scan the package source, and map the theme tokens (HSL channels) to colours.
