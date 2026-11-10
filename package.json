@@ -10,6 +10,7 @@
     "test": "turbo run test",
     "lint": "turbo run lint",
     "type-check": "turbo run type-check",
+    "typecheck": "turbo run typecheck",
     "clean": "turbo run clean",
     "landing:dev": "bun dev --cwd apps/landing",
     "landing:build": "bun run build --cwd apps/landing",
